@@ -33,12 +33,12 @@ An automated assignment engine that reduces manual triage by routing new inciden
 
 | Item | Details |
 |---|---|
-| Project | 02: Automated Incident Assignment |
+| Project | Automated Incident Assignment |
 | Category | ITSM |
 | Level | Intermediate |
 | Platform | ServiceNow Personal Developer Instance (PDI) |
-| Author | YOUR NAME |
-| ServiceNow release | YOUR RELEASE |
+| Author | SUNIL KUMAR |
+| ServiceNow release | AUSTRALIA |
 | Repository | `servicenow-project-02-automated-incident-assignment` |
 
 ## Business problem
