@@ -1,0 +1,5 @@
+erDiagram
+  sys_user_group ||--o{ u_assignment_rule : "target"
+  sys_user_group ||--o{ sys_user_grmember : "has"
+  sys_user ||--o{ sys_user_grmember : "joins"
+  sys_user_group ||--o{ incident : "owns"

@@ -1,0 +1,4 @@
+u_category,u_assignment_group,u_order,u_active
+hardware,Hardware,100,true
+software,Software,100,true
+network,Network,100,true
